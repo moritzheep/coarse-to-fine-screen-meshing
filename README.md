@@ -1,5 +1,5 @@
 # Fast Normal Integration for Photometric Stereo Using Coarse-to-Fine Meshing
-### [Project Page](https://moritzheep.github.io/coarse-to-fine-screen-meshing/) | [Paper](https://arxiv.org/abs/2504.00867)
+### [Project Page](https://moritzheep.github.io/coarse-to-fine-screen-meshing/) | [Paper](http://arxiv.org/abs/2612.30313)
 
 
 [Moritz Heep](https://moritzheep.github.io/) (University of Bonn),
