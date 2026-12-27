@@ -4,7 +4,7 @@
 
 [Moritz Heep](https://moritzheep.github.io/) (University of Bonn),
 
-[Florian Bernard](https://lovc.cs.uni-bonn.de/) (University of Bonn)
+[Florian Bernard](https://lovc.cs.uni-bonn.de/index.php/team/florian-bernard/) (University of Bonn)
 
 # Coming Soon
 
